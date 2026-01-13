@@ -47,7 +47,7 @@ Thor Labs Linear Stage/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/Thor-Labs-Linear-Stage.git
+git clone https://github.com/S8bin-dev/Thor-Labs-Linear-Stage.git
 cd Thor-Labs-Linear-Stage
 ```
 
